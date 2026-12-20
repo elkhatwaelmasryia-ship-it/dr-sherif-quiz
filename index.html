@@ -172,6 +172,47 @@ body{font:14px -apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-ser
 .krow{display:flex;gap:10px;align-items:baseline;border-bottom:1px dotted var(--ac45);padding:4px 0;font-size:14px}
 .krow b{min-width:1.6em;color:var(--pri)}
 .keysheet .dr{font-size:2.1em}
+
+/* ---------- theme-aware surfaces: readable in light and dark ---------- */
+#top{background:var(--pn);border-bottom:1px solid var(--bd)}
+.seg{background:var(--bg);box-shadow:inset 0 1px 2px rgba(0,0,0,.08)}
+.seg button{color:var(--tx)}
+.seg button.on{background:var(--pn);color:var(--tx);box-shadow:0 1px 2px rgba(0,0,0,.18)}
+#panel{background:var(--pn);box-shadow:-1px 0 0 var(--bd)}
+.tabs{background:var(--pn);border-bottom:1px solid var(--bd)}
+.tabs button{background:var(--bg);color:var(--tx);border:1px solid var(--bd);box-shadow:none}
+.tabs button.on{background:#0A2A24;color:#fff;border-color:#0A2A24}
+.bt:hover,.b:hover,.tabs button:hover{background:var(--bg);border-color:var(--bd)}
+.bt.p:hover{background:linear-gradient(180deg,#16483d,#0d332b)}
+#fields .fitem{background:var(--bg);border-color:var(--bd)}
+#fields textarea,#fields input{background:var(--pn);color:var(--tx);border-color:var(--bd)}
+#fields .fk{background:var(--pn);color:var(--tx);border-color:var(--bd)}
+#fields .fk.on{background:#0A2A24;color:#fff;border-color:#0A2A24}
+#start{background:radial-gradient(1200px 600px at 50% -10%,#fdfbf6,#efece5 60%,#e8e4db)}
+#start h1{color:#16241f}
+#start .stcard{background:#fff;border-color:#e6e2da}
+#start .stcard b{color:#16241f}
+#start .stcard em{color:#5d5c56}
+#start .stcard .ic{background:#f3efe4;color:#0A2A24}
+#start .stsub,#start .stfoot{color:#6b6a63}
+@media(prefers-color-scheme:dark){
+ :root:not([data-theme="light"]) #start{background:radial-gradient(1200px 600px at 50% -10%,#232322,#1b1b1a 60%,#141413)}
+ :root:not([data-theme="light"]) #start h1{color:#f4f1ea}
+ :root:not([data-theme="light"]) #start .stcard{background:#242423;border-color:#3a3a38}
+ :root:not([data-theme="light"]) #start .stcard b{color:#f4f1ea}
+ :root:not([data-theme="light"]) #start .stcard em{color:#a8a5a0}
+ :root:not([data-theme="light"]) #start .stcard .ic{background:#2f2f2d;color:#e8d9a8}
+ :root:not([data-theme="light"]) #start .stsub,:root:not([data-theme="light"]) #start .stfoot{color:#a8a5a0}
+ :root:not([data-theme="light"]) .bt.p{background:linear-gradient(180deg,#1d5a4c,#123f34);border-color:#0b2b24}
+}
+:root[data-theme="dark"] #start{background:radial-gradient(1200px 600px at 50% -10%,#232322,#1b1b1a 60%,#141413)}
+:root[data-theme="dark"] #start h1{color:#f4f1ea}
+:root[data-theme="dark"] #start .stcard{background:#242423;border-color:#3a3a38}
+:root[data-theme="dark"] #start .stcard b{color:#f4f1ea}
+:root[data-theme="dark"] #start .stcard em{color:#a8a5a0}
+:root[data-theme="dark"] #start .stcard .ic{background:#2f2f2d;color:#e8d9a8}
+:root[data-theme="dark"] #start .stsub,:root[data-theme="dark"] #start .stfoot{color:#a8a5a0}
+:root[data-theme="dark"] .bt.p{background:linear-gradient(180deg,#1d5a4c,#123f34);border-color:#0b2b24}
 @media print{
 @page{size:A4;margin:0}
 html,body{background:none}:root{padding:0}
