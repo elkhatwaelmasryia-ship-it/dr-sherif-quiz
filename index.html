@@ -92,7 +92,9 @@ body:not(.tools) .ctl{display:none!important}
 .ft span:last-child{font:700 .8em var(--bf);letter-spacing:.25em}
 .q .bar{position:absolute;right:0;top:-34px;display:none;gap:4px;background:var(--pn);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:3px;z-index:6;font:12px system-ui;box-shadow:0 2px 10px rgba(0,0,0,.14)}
 .q:hover .bar,.q:focus-within .bar{display:flex}
-.bar2{position:absolute;right:0;top:0;display:flex;gap:6px;font:12px system-ui}
+.bar2{position:absolute;right:0;top:0;display:flex;gap:6px;font:12px system-ui;opacity:.32;transition:opacity .16s ease}
+.sth:hover .bar2,.sth:focus-within .bar2{opacity:1}
+.bar2 .b{padding:5px 9px;min-height:30px;font-size:11px;box-shadow:none}
 .x{display:none;position:absolute;right:-4px;top:-2px;padding:0 7px;min-height:24px}.op:hover .x,.op:focus-within .x{display:inline-block}
 .sheet>.stk{position:absolute;touch-action:none;cursor:move}
 .stk.on{outline:2px dashed #3b82f6;outline-offset:3px}
@@ -126,7 +128,9 @@ body{font:14px -apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-ser
 .seg button{border:0;background:transparent;box-shadow:none;border-radius:9px;min-width:34px;padding:7px 10px}
 .seg button.on{background:#fff;color:#0A2A24;box-shadow:0 1px 2px rgba(16,24,40,.12)}
 #panel{background:#fff;box-shadow:-1px 0 0 rgba(0,0,0,.06)}
-.tabs{background:#fff;padding:10px 0 8px;border-bottom:1px solid #f0eee9;margin-bottom:6px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:#fff;padding:10px 0 10px;border-bottom:1px solid #f0eee9;margin-bottom:8px;position:sticky;top:0}
+.tabs button{width:100%;padding:9px 4px;font-size:11px;min-height:36px;letter-spacing:.01em}
+#hnd,#cls{font-size:12px}
 .tabs button{border-radius:9px;background:#f6f4f0;border-color:transparent;font-weight:600}
 .tabs button.on{background:#0A2A24;color:#fff;border-color:#0A2A24}
 .wrap{animation:fade .18s ease}
