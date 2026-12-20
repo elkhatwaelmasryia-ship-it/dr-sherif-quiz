@@ -90,6 +90,8 @@ body:not(.tools) .ctl{display:none!important}
 .car{font:400 1.35em/1.6 Amiri,serif;color:var(--acd)}
 .ft{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--acc);margin-top:1em;padding-top:.6em;font:600 1.4em var(--hf);letter-spacing:.14em;text-transform:uppercase;color:var(--pri)}
 .ft span:last-child{font:700 .8em var(--bf);letter-spacing:.25em}
+.pwby{margin-top:.5em;padding-top:.35em;text-align:center;font:600 8.5px/1.45 Cairo,system-ui,sans-serif;letter-spacing:.04em;color:var(--pri);opacity:.55}
+.pwby span{display:inline-block;margin-inline-start:.45em;font-size:8px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
 .q .bar{position:absolute;right:0;top:-34px;display:none;gap:4px;background:var(--pn);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:3px;z-index:6;font:12px system-ui;box-shadow:0 2px 10px rgba(0,0,0,.14)}
 .q:hover .bar,.q:focus-within .bar{display:flex}
 .bar2{position:absolute;right:0;top:0;display:flex;gap:6px;font:12px system-ui;opacity:.32;transition:opacity .16s ease}
@@ -466,6 +468,7 @@ if(t.clp==='top')x+=clh;
 Q.s.forEach((sec,si)=>{x+=`<div class="sec"><div class="sth">${ed(`s.${si}.t`,sec.t,'st')}<div class="ctl bar2">${bt('addq','+ Question',qi,si)}${bt('dels','Delete section',qi,si)}</div></div>`;sec.i.forEach((it,ii)=>{n++;x+=item(qi,si,ii,n)});x+='</div>'});
 x+='<div class="bot">';if(t.clp!=='top')x+=clh;
 if(v('ft'))x+=`<div class="ft">${ed('f.l',Q.f.l)}${ed('f.r',Q.f.r)}</div>`;
+x+='<div class="pwby" dir="rtl">أكاديمية الخطوة المصرية<span>Al Khatwa Academy</span></div>';
 return x+'</div>'+Q.k.map((s,i)=>stk(s,i,qi)).join('')+'</div>'}
 function T(){$$('.sheet').forEach(el=>{const t=A.q[+el.dataset.q].t,e=el.style,tp=TPL[t.tpl]||TPL.royal,bn=t.bn||t.pri,nc=t.nc||(t.ns==='plain'?mx(t.acc,'#000000',.6):t.acc);
 el.dataset.tpl=t.tpl;el.dataset.ns=t.ns;
